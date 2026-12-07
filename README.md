@@ -48,3 +48,7 @@ Add `Mpociot\Teamwork\Traits\UserHasTeams` to your User model and set `teamwork.
 ## License
 
 MIT — same as upstream Teamwork.
+
+---
+
+Built and maintained by [Quick Brown Fox](https://quickbrownfox.io).
